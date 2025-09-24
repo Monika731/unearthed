@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gift Details • UnEarthed</title>
+
+    <link rel="stylesheet" href="../src/style.css" />
+
+    <!-- Header builder (creates the site header) -->
+    <script defer src="/scripts/header.js"></script>
+
+    <!-- Page-specific logic for loading one gift -->
+    <script defer src="/scripts/gifts.js"></script>
+  </head>
+
+  <body>
+    <!-- Header populated by header.js -->
+    <header></header>
+
+    <!-- Main content -->
+    <main id="gift-content" class="gift-info">
+      <div class="image-container">
+        <img id="image" src="" alt="Gift image" />
+      </div>
+
+      <div class="gift-details">
+        <h2 id="name"></h2>
+        <p id="submittedBy"></p>
+        <p id="submittedOn"></p>
+        <p id="pricePoint"></p>
+        <p id="audience"></p>
+        <p id="description"></p>
+      </div>
+    </main>
+  </body>
+  </html>
+
